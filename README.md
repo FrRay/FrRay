@@ -1,5 +1,5 @@
-<div id="title" align=center>
+<div align="center">
 
-[![Markov's GitHub stats](https://github-readme-stats.vercel.app/api?username=FrRay&show_icons=true&theme=cobalt)](https://bing.com)
+[![FrRay's GitHub Stats](https://github-stats-extended.vercel.app/api?username=FrRay&show_icons=true&theme=cobalt)](https://github.com/FrRay)
 
 </div>
